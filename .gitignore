@@ -1,0 +1,10 @@
+# Local scan cache — raw settlements + buyer wallets. Never commit.
+recon/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/

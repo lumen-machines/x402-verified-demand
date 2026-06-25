@@ -1,0 +1,2 @@
+# Runtime dependency for live scanning (the pure logic + tests need nothing extra).
+httpx>=0.27
